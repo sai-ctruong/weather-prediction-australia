@@ -22,7 +22,7 @@ Dự án này sử dụng dữ liệu thời tiết từ Úc để huấn luyệ
 
 1. Clone repository:
 ```bash
-git clone https://github.com/[your-username]/weather-prediction-australia.git
+git clone https://github.com/sai-ctruong/weather-prediction-australia.git
 cd weather-prediction-australia
 ```
 
@@ -120,7 +120,3 @@ Dự án này được phát hành dưới giấy phép MIT.
 
 Đồ án Machine Learning - Dự báo thời tiết Úc
 
-## 🙏 Lời cảm ơn
-
-- Dữ liệu từ Australian Bureau of Meteorology
-- Cảm ơn cộng đồng Streamlit và scikit-learn
